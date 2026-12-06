@@ -1,0 +1,10 @@
+import { ArrowUpRight } from "lucide-react";
+import { PageFrame } from "@/components/SiteChrome";
+import EnquiryForm from "@/components/EnquiryForm";
+const img=(id:string)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=1600&q=88`;
+export default function PartnersPage(){return <PageFrame><main className="subpage">
+  <section className="subpage-hero partners-hero" style={{backgroundImage:`linear-gradient(90deg,rgba(12,31,24,.82),rgba(12,31,24,.17)),url(${img("photo-1518837695005-2083093ee35b")})`}}><p className="eyebrow eyebrow-light">FOR KENYA'S HOSPITALITY COMMUNITY</p><h1>Good experiences<br/><em>deserve to be</em><br/>discovered.</h1><p>Bring your hotel, lodge, tour, transport or local experience to travellers looking for something more personal.</p><a href="#partner-enquiry" className="button button-clay">Start a conversation <ArrowUpRight size={15}/></a></section>
+  <section className="partner-intro"><p className="eyebrow dark-eyebrow">A MORE PERSONAL WAY TO BE FOUND</p><h2>Make the right<br/><em>connections.</em></h2><p>Kenaura is building a curated network of Kenya's hospitality and experience providers. We want to understand what you offer, who it is right for and how we can help the right travellers discover it.</p></section>
+  <section className="partner-audience"><div><span>01</span><h3>Places to stay</h3><p>Hotels, boutique stays, safari camps, lodges and private villas.</p></div><div><span>02</span><h3>People who guide</h3><p>Tour operators, guides, cultural hosts and specialist experience providers.</p></div><div><span>03</span><h3>Ways to get there</h3><p>Ground transport, private transfers and trusted mobility partners.</p></div></section>
+  <section className="partner-form-section" id="partner-enquiry"><div><p className="eyebrow">LET'S GET TO KNOW YOU</p><h2>Tell us what<br/><em>you do best.</em></h2><p>Share a few details and start a conversation about working together. No listing or commercial terms are implied by this enquiry.</p></div><EnquiryForm mode="partner"/></section>
+</main></PageFrame>}
