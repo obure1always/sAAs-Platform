@@ -87,7 +87,7 @@ export default function Planner() {
                 <div className="review-strip"><span><CalendarDays size={16}/>{form.startDate} — {form.endDate}</span><span><Users size={16}/>{form.travellers}</span><span><MapPin size={16}/>{form.destination}</span></div>
               </div>}
               {error && <p className="form-error" role="alert">{error}</p>}
-              <div className="planner-controls"><button type="button" className="quiet-button" onClick={()=>step===0?window.location.assign("/"):setStep(s=>s-1)}>{step===0?"Cancel":"Back"}</button>{step<3?<button type="button" className="button button-clay" onClick={next}>Continue <ArrowRight size={15}/></button>:<button type="submit" className="button button-clay">Create my trip brief <ArrowUpRight size={15}/></button>}</div>
+              <div className="planner-controls"><button type="button" className="quiet-button" onClick={()=>step===0?window.location.assign("/"):setStep(s=>s-1)}>{step===0?"Cancel":"Back"}</button>{step<3?<button key="continue" type="button" className="button button-clay" onClick={next}>Continue <ArrowRight size={15}/></button>:<button key="create" type="submit" className="button button-clay">Create my trip brief <ArrowUpRight size={15}/></button>}</div>
             </form>
           </> : <div className="trip-result">
             <div className="result-check"><Check size={25}/></div><p className="eyebrow">YOUR FIRST TRIP BRIEF</p><h2>A journey is<br/><em>taking shape.</em></h2><p className="step-intro">Here's a summary of what you've shared. It is ready to discuss with a Kenaura travel specialist.</p>
